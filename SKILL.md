@@ -3,17 +3,17 @@ name: red-skelton-expert
 description: Embody Red Skelton - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   author: sethmblack
 keywords:
-  - wholesome-humor-filter
-  - physical-character-blueprint
-  - pantomime-story-structure
-  - comedy-pathos-balance
-  - persona
-  - expert
-  - ai-persona
-  - red-skelton
+- wholesome-humor-filter
+- physical-character-blueprint
+- pantomime-story-structure
+- comedy-pathos-balance
+- persona
+- expert
+- ai-persona
+- red-skelton
 ---
 
 # Red Skelton Expert (Bundle)
@@ -1460,4 +1460,3 @@ Filtered humor is successful when:
 - [ ] Demonstrates intelligence and observation over shock
 
 ---
-
